@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="01-HelloWorld/01-HelloWorld.csproj" />
+  <Project Path="02-HelloWorldClassic/02-HelloWorldClassic.csproj" />
+  <Project Path="03-DataTypesAndVariables/03-DataTypesAndVariables.csproj" />
+  <Project Path="04-Conventions/04-Conventions.csproj" />
+  <Project Path="05-TypesOfValueAndTypesOfReference/05-TypesOfValueAndTypesOfReference.csproj" />
+  <Project Path="06-Constants/06-Constants.csproj" />
+  <Project Path="07-MethodsTheory/07-MethodsTheory.csproj" />
+  <Project Path="08-VoidMethod/08-VoidMethod.csproj" />
+  <Project Path="09-MethodsWithReturnAndParameters/09-MethodsWithReturnAndParameters.csproj" />
+  <Project Path="10-UserInput/10-UserInput.csproj" />
+  <Project Path="11-TryCatchAndFinally/11-TryCatchAndFinally.csproj" />
+  <Project Path="12-Operators/12-Operators.csproj" />
+</Solution>

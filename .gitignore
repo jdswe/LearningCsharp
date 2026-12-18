@@ -1,0 +1,7 @@
+bin/
+obj/
+.idea/
+.vs/
+*.user
+# PDFs de terceros: se guardan solo en local
+*.pdf
